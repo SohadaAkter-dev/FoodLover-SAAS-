@@ -1,0 +1,455 @@
+body {
+  overflow-x: hidden;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+ul, ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-expand-lg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+}
+.navbar-expand-lg .nav-link {
+  color: #fff;
+  padding-top: 0px;
+  padding-right: 50px;
+  padding-bottom: 0px;
+  padding-left: 50px !important;
+  transition: all linear 0.5s;
+}
+.navbar-expand-lg .nav-link:hover {
+  color: #FFB801;
+}
+
+#banner {
+  background: url(/images/banner.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 250px;
+  padding-right: 0px;
+  padding-bottom: 100px;
+  padding-left: 0px;
+  background-position: center;
+  position: relative;
+  z-index: 1;
+}
+#banner::after {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: #272839;
+  opacity: 0.8;
+  z-index: -1;
+}
+#banner .banner-text {
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 60px;
+}
+#banner .banner-text h1 {
+  color: #fff;
+  margin-top: 0px;
+  margin-right: 50px;
+  margin-bottom: 0px;
+  margin-left: 50px;
+  line-height: 50px;
+}
+#banner .banner-text p {
+  color: #fff;
+  padding-top: 0px;
+  padding-right: 100px;
+  padding-bottom: 0px;
+  padding-left: 100px;
+  line-height: 24px;
+  margin-top: 30px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 0px;
+}
+#banner .banner-text .banner-button a {
+  margin-top: 20px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 0px;
+  padding-top: 16px;
+  padding-right: 42px;
+  padding-bottom: 16px;
+  padding-left: 42px;
+  background-color: #FF0000;
+  color: #fff;
+  border-top-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  transition: all linear 0.5s;
+}
+#banner .banner-text .banner-button a:hover {
+  box-shadow: 0px 0px 50px 0px #FF0000;
+}
+
+#about {
+  background-color: #272839;
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 100px;
+  padding-left: 0px;
+}
+#about .about-image img {
+  margin-top: 50px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 0px;
+}
+#about .about-text h2 {
+  color: #fff;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 58px;
+}
+#about p {
+  color: #fff;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 24px;
+}
+#about .shape-wrapper {
+  position: relative;
+}
+#about .shape-img {
+  position: relative;
+}
+#about .shape-img img {
+  width: 100%;
+  height: 600px;
+  margin-top: 100px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 0px;
+}
+#about .image1 img {
+  height: 600px;
+  width: 500px;
+}
+#about .image2 img {
+  height: 500px;
+  width: 400px;
+}
+#about .image1 {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+#about .image2 {
+  position: absolute;
+  bottom: -58px;
+  left: 0;
+}
+#about .shape-text {
+  position: absolute;
+  top: 18%;
+  left: -30%;
+}
+#about .shape-text h2 {
+  color: #fff;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 30px;
+  line-height: 24px;
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 20px;
+  padding-left: 0px;
+}
+#about .shape-text p {
+  color: #fff;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  margin-top: 0px;
+  margin-right: 697px;
+  margin-bottom: 0px;
+  margin-left: 697px;
+}
+
+#gallery {
+  position: relative;
+  margin-top: 30px;
+}
+#gallery h2 {
+  text-align: center;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 58px;
+  color: #000;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 30px;
+  margin-left: 0px;
+}
+#gallery .gal1 {
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 35px;
+  margin-left: 0px;
+}
+#gallery .gal-details {
+  position: relative;
+}
+#gallery .gal-details .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 97.5%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  opacity: 0;
+  transition: all linear 0.4s;
+  transform-origin: right;
+}
+#gallery .gal-details .overlay a {
+  color: #FFB801;
+  text-align: center;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 58px;
+  margin-top: 0;
+  margin-left: 20%;
+  transition: all linear 0.5s;
+}
+#gallery .gal-details .overlay:hover a {
+  margin-top: 55%;
+}
+#gallery .gal-details:hover .overlay {
+  opacity: 1;
+}
+
+.gal2 {
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 35px;
+  margin-left: 0px;
+}
+
+#enjoy {
+  background: url(/images/FOOD.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding-top: 100px;
+  padding-right: 400px;
+  padding-bottom: 100px;
+  padding-left: 400px;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 30px;
+  margin-left: 0px;
+}
+#enjoy .enjoy-text {
+  padding-top: 120px;
+  padding-right: 100px;
+  padding-bottom: 120px;
+  padding-left: 100px;
+  background-color: #272839;
+  border: 5px solid #FFB801;
+}
+#enjoy h2 {
+  color: #fff;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 48px;
+}
+#enjoy p {
+  color: #fff;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 24px;
+}
+
+#menu {
+  background-color: #272839;
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 200px;
+  padding-left: 0px;
+}
+#menu h2 {
+  color: #fff;
+  padding-top: 30px;
+  padding-right: 0px;
+  padding-bottom: 30px;
+  padding-left: 0px;
+  text-align: center;
+}
+#menu .menu-details {
+  width: 400px;
+}
+#menu .menu-details .menu-text {
+  width: 400px;
+}
+#menu .menu-details h2 {
+  color: #FFB801;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 39px;
+}
+#menu .menu-details h3 {
+  color: #FFB801;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #fff;
+  width: 349px;
+  margin: 0 auto;
+  text-align: center;
+}
+#menu .menu-details p {
+  color: #FFB801;
+  text-align: center;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+#meal {
+  background-color: #FFB801;
+}
+#meal .meal-img img {
+  margin-top: -10%;
+}
+#meal .meal-text h2 {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 58px;
+  color: #fff;
+}
+#meal p {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 39px;
+  padding-top: 0px;
+  padding-right: 85px;
+  padding-bottom: 0px;
+  padding-left: 85px;
+  color: #fff;
+}
+
+#footer {
+  background-color: #272839;
+  padding-top: 30px;
+  padding-right: 0px;
+  padding-bottom: 30px;
+  padding-left: 0px;
+}
+#footer .footer-img img {
+  width: 200px;
+  width: 200px;
+}
+#footer .footer1-text h2 {
+  color: #fff;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 39px;
+  opacity: 0.44;
+}
+#footer .footer1-text ul li a {
+  color: #fff;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  margin-left: 10px;
+}
+#footer .footer2-text {
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 31%;
+}
+#footer .footer2-text .footer-icon {
+  margin-left: 35px;
+}
+#footer .footer2-text .footer-icon a {
+  color: #fff;
+  font-size: 25px;
+  transition: all linear 0.4s;
+}
+#footer .footer2-text .footer-icon a:hover {
+  color: #FFB801;
+}
+#footer .footer3-text {
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 61%;
+}
+#footer .footer3-text h2 {
+  color: #fff;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 39px;
+  opacity: 0.44;
+}
+#footer .footer3-text p {
+  color: #fff;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  margin-left: 10px;
+}/*# sourceMappingURL=style.css.map */

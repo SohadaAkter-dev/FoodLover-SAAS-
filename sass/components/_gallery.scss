@@ -1,0 +1,56 @@
+#gallery{
+    position: relative;
+    margin-top: 30px;
+    h2{
+        text-align: center;
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 48px;
+        line-height: 58px; 
+        color: $third-color;
+        @include mgapping(0px, 0px, 30px, 0px);
+    }
+    .gal1{
+        @include mgapping(0px, 0px, 35px, 0px);
+    }  
+    .gal-details{
+        position: relative;  
+        .overlay{ 
+            position:absolute;
+            top: 0;
+            left: 0;
+            width: 97.5%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            opacity: 0;  
+            transition: all linear .4s;
+            transform-origin: right;
+        
+            a{
+                color: $secondary-color;
+                text-align: center;
+                font-family: 'Inter';
+                font-style: normal;
+                font-weight: 700;
+                font-size: 32px;
+                line-height: 58px; 
+                margin-top: 0;
+                margin-left: 20%; 
+                transition: all linear .5s;
+            }
+            
+            
+        } 
+        .overlay:hover a{
+        margin-top: 55%;
+        }
+    }
+    
+    .gal-details:hover .overlay{
+        opacity: 1;  
+    }
+    }
+    .gal2{
+        @include mgapping(0px, 0px, 35px, 0px);
+    }

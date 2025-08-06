@@ -1,0 +1,16 @@
+.navbar-expand-lg{ 
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    .nav-link {
+        color: $primary-color;
+        @include pgapping(0px, 50px, 0px, 50px !important);
+        transition: all linear .5s;
+        &:hover{
+            color: $secondary-color;
+        }
+    }
+   
+}

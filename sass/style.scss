@@ -1,0 +1,13 @@
+@import "./mixins/gapping"; 
+// @import "../node_modules/bootstrap/scss/bootstrap.scss";
+@import "./common/common";
+@import "../sass/variables/bg";
+@import "../sass/variables/color";
+@import "./components/navbar";
+@import "./components/banner";
+@import "../sass/components/about";
+@import "../sass/components/gallery";
+@import "../sass/components/enjoy";
+@import "../sass/components/menu";
+@import "../sass/components/meal";
+@import "../sass/components/footer";

@@ -1,0 +1,29 @@
+#enjoy{ 
+    background: url(/images/FOOD.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    @include pgapping(100px, 400px, 100px, 400px);
+    @include mgapping(0px, 0px, 30px, 0px);
+    .enjoy-text{
+        @include pgapping(120px, 100px, 120px, 100px);
+        background-color: $primary-bg;
+        border: 5px solid $secondary-bg;
+    }
+    h2{
+        color:$primary-color ;
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 30px;
+        line-height: 48px;
+    }
+    p{
+        color:$primary-color ;
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 22px; 
+        line-height: 24px;
+    }
+}

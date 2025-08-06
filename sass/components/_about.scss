@@ -1,0 +1,76 @@
+#about{
+    background-color:$primary-bg;
+    @include pgapping(0px, 0px, 100px, 0px);
+    .about-image img{
+        @include mgapping(50px, 0px, 0px, 0px);
+    }
+    .about-text h2{
+        color: $primary-color; 
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 500;
+        font-size: 48px;
+        line-height: 58px;
+    }
+    p {
+        color: $primary-color;
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 400;
+        font-size: 22px; 
+        line-height: 24px;
+    }
+    .shape-wrapper{
+        position: relative;
+    }
+    .shape-img{
+        position: relative;
+    }
+    .shape-img img{
+        width: 100%;
+        height: 600px;
+        @include mgapping(100px, 0px, 0px, 0px);
+    }
+    .image1 img{
+        height: 600px;
+        width: 500px;
+    }
+    .image2 img{
+        height: 500px;
+        width: 400px;
+    }
+    .image1{
+        position: absolute;
+        top: 0;
+        right: 0; 
+    }
+    .image2{
+        position: absolute;
+        bottom: -58px;
+        left: 0; 
+    } 
+    .shape-text {
+        position: absolute;
+        top: 18%;
+        left: -30%;
+    }
+    .shape-text h2 {
+        color: $primary-color;
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 900;
+        font-size: 30px;
+        line-height: 24px; 
+        @include pgapping(0px, 0px, 20px, 0px);
+    }
+    .shape-text p {
+        color: $primary-color;
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 24px;
+        @include mgapping(0px, 697px, 0px, 697px);
+    }
+    
+} 
